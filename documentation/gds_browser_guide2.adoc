@@ -173,7 +173,7 @@ RETURN min(routeDistance), max(routeDistance), avg(routeDistance), stdev(routeDi
 
 // Note that we cannot repeat the same query as in the original browser guide because that
 // graph had a property of "book" in its relationship.
-We do not have the equivalent in 
+// We do not have the equivalent in 
 // this graph.
 
 == Graph creation
